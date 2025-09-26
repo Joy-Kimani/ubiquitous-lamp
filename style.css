@@ -1,0 +1,38 @@
+/* General style for the page */
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background: #f9f9f9;
+}
+
+/* Boxes */
+.box {
+  background: lightblue;
+  border: 2px solid navy;
+  padding: 20px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+  border-radius: 10px;
+}
+
+/* Container style */
+.container {
+  margin: 20px 0;
+  gap: 10px;
+}
+
+/* Flexbox playground */
+.flex {
+  display: flex;
+  flex-direction: row-reverse;      
+  justify-content: space-around;  
+  align-items: center;       
+}
+
+/* Grid playground */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 equal columns */
+  gap: 40px;
+}
